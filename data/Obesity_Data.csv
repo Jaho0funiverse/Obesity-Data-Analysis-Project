@@ -1,0 +1,109 @@
+ID,Age,Gender,Height,Weight,BMI,Label,Simplified_Label,Age_Group
+1,25,Male,175,80,26.1,Overweight,Overweight,Adult
+2,30,Female,160,60,23.4,Normal Weight,Normal Weight,Adult
+3,35,Male,180,90,27.8,Overweight,Overweight,Adult
+4,40,Female,150,50,22.2,Normal Weight,Normal Weight,Adult
+5,45,Male,190,100,27.7,Overweight,Overweight,Adult
+6,50,Female,140,40,20.4,Normal Weight,Normal Weight,Adult
+7,55,Male,200,110,27.5,Overweight,Overweight,Adult
+8,60,Female,130,30,17.8,Underweight,Underweight,Adult
+9,65,Male,210,120,27.2,Overweight,Overweight,Older Adult
+10,70,Female,120,20,13.9,Underweight,Underweight,Older Adult
+11,18,Male,175,70,22.9,Normal Weight,Normal Weight,Youth
+12,23,Female,160,50,19.5,Normal Weight,Normal Weight,Youth
+13,28,Male,180,80,24.7,Normal Weight,Normal Weight,Adult
+14,33,Female,150,60,26.7,Overweight,Overweight,Adult
+15,38,Male,190,90,24.9,Normal Weight,Normal Weight,Adult
+16,43,Female,140,50,25.5,Overweight,Overweight,Adult
+17,48,Male,200,100,25,Overweight,Overweight,Adult
+18,53,Female,130,40,23.7,Normal Weight,Normal Weight,Adult
+19,58,Male,210,110,24.9,Normal Weight,Normal Weight,Adult
+20,63,Female,120,30,20.8,Normal Weight,Normal Weight,Adult
+21,68,Male,175,80,26.1,Overweight,Overweight,Older Adult
+22,73,Female,160,60,23.4,Normal Weight,Normal Weight,Older Adult
+23,78,Male,180,90,27.8,Overweight,Overweight,Older Adult
+24,83,Female,150,50,22.2,Normal Weight,Normal Weight,Older Adult
+25,88,Male,190,100,27.7,Overweight,Overweight,Older Adult
+26,93,Female,140,40,20.4,Normal Weight,Normal Weight,Older Adult
+27,98,Male,200,110,27.5,Overweight,Overweight,Older Adult
+28,103,Female,130,30,17.8,Underweight,Underweight,Older Adult
+29,108,Male,210,120,27.2,Overweight,Overweight,Older Adult
+30,19,Male,175,75,24.5,Normal Weight,Normal Weight,Youth
+31,24,Female,160,55,21.5,Normal Weight,Normal Weight,Youth
+32,29,Male,180,85,26.2,Overweight,Overweight,Adult
+33,39,Male,190,95,26.3,Overweight,Overweight,Adult
+34,44,Female,140,75,38.3,Obese Class 2,Obese,Adult
+35,49,Male,200,105,26.3,Overweight,Overweight,Adult
+36,54,Female,130,85,50.3,Obese Class 3,Obese,Adult
+37,59,Male,210,115,26.1,Overweight,Overweight,Adult
+38,64,Female,120,95,66,Obese Class 3,Obese,Adult
+39,17,Male,175,65,21.2,Normal Weight,Normal Weight,Youth
+40,22,Female,160,45,17.6,Underweight,Underweight,Youth
+41,27,Male,180,75,23.1,Normal Weight,Normal Weight,Adult
+42,32,Female,150,55,24.4,Normal Weight,Normal Weight,Adult
+43,37,Male,190,85,23.5,Normal Weight,Normal Weight,Adult
+44,42,Female,140,65,33.2,Obese Class 1,Obese,Adult
+45,47,Male,200,95,23.8,Normal Weight,Normal Weight,Adult
+46,52,Female,130,75,44.4,Obese Class 3,Obese,Adult
+47,57,Male,210,105,23.8,Normal Weight,Normal Weight,Adult
+48,62,Female,120,85,59,Obese Class 3,Obese,Adult
+49,67,Male,175,65,21.2,Normal Weight,Normal Weight,Older Adult
+50,72,Female,160,45,17.6,Underweight,Underweight,Older Adult
+51,77,Male,180,75,23.1,Normal Weight,Normal Weight,Older Adult
+52,82,Female,150,55,24.4,Normal Weight,Normal Weight,Older Adult
+53,87,Male,190,85,23.5,Normal Weight,Normal Weight,Older Adult
+54,92,Female,140,65,33.2,Obese Class 1,Obese,Older Adult
+55,97,Male,200,95,23.8,Normal Weight,Normal Weight,Older Adult
+56,102,Female,130,75,44.4,Obese Class 3,Obese,Older Adult
+57,107,Male,210,105,23.8,Normal Weight,Normal Weight,Older Adult
+58,112,Female,120,85,59,Obese Class 3,Obese,Older Adult
+59,16,Male,175,55,18,Underweight,Underweight,Youth
+60,21,Female,160,35,13.7,Underweight,Underweight,Youth
+61,26,Male,180,65,20.1,Normal Weight,Normal Weight,Adult
+62,31,Female,150,45,20,Normal Weight,Normal Weight,Adult
+63,36,Male,190,75,20.8,Normal Weight,Normal Weight,Adult
+64,41,Female,140,55,28.1,Overweight,Overweight,Adult
+65,46,Male,200,85,21.3,Normal Weight,Normal Weight,Adult
+66,51,Female,130,65,38.5,Obese Class 2,Obese,Adult
+67,56,Male,210,95,21.5,Normal Weight,Normal Weight,Adult
+68,61,Female,120,75,52.1,Obese Class 3,Obese,Adult
+69,15,Male,175,45,14.7,Underweight,Underweight,Youth
+70,20,Female,160,30,11.7,Underweight,Underweight,Youth
+71,25,Male,180,55,17,Underweight,Underweight,Adult
+72,30,Female,150,40,17.8,Underweight,Underweight,Adult
+73,35,Male,190,65,18,Underweight,Underweight,Adult
+74,40,Female,140,50,25.5,Overweight,Overweight,Adult
+75,45,Male,200,75,18.8,Normal Weight,Normal Weight,Adult
+76,50,Female,130,60,35.5,Obese Class 2,Obese,Adult
+77,55,Male,210,85,19.3,Normal Weight,Normal Weight,Adult
+78,60,Female,120,70,48.6,Obese Class 3,Obese,Adult
+79,14,Male,175,35,11.4,Underweight,Underweight,Children
+80,19,Female,160,25,9.8,Underweight,Underweight,Youth
+81,24,Male,180,45,13.9,Underweight,Underweight,Youth
+82,29,Female,150,30,13.3,Underweight,Underweight,Adult
+83,34,Male,190,55,15.2,Underweight,Underweight,Adult
+84,13,Male,175,25,8.2,Underweight,Underweight,Children
+85,18,Female,160,20,7.8,Underweight,Underweight,Youth
+86,23,Male,180,30,9.3,Underweight,Underweight,Youth
+87,28,Female,150,25,11.1,Underweight,Underweight,Adult
+88,33,Male,190,40,11.1,Underweight,Underweight,Adult
+89,38,Female,140,35,17.9,Underweight,Underweight,Adult
+90,43,Male,200,50,12.5,Underweight,Underweight,Adult
+91,48,Female,130,40,23.7,Normal Weight,Normal Weight,Adult
+92,53,Male,210,55,12.5,Underweight,Underweight,Adult
+93,58,Female,120,35,24.3,Normal Weight,Normal Weight,Adult
+94,12,Male,175,15,4.9,Underweight,Underweight,Children
+95,17,Female,160,15,5.9,Underweight,Underweight,Youth
+96,22,Male,180,20,6.2,Underweight,Underweight,Youth
+97,27,Female,150,20,8.9,Underweight,Underweight,Adult
+98,32,Male,190,25,6.9,Underweight,Underweight,Adult
+99,37,Female,140,25,12.8,Underweight,Underweight,Adult
+100,42,Male,200,30,7.5,Underweight,Underweight,Adult
+101,47,Female,130,30,17.8,Underweight,Underweight,Adult
+102,52,Male,210,35,7.9,Underweight,Underweight,Adult
+103,57,Female,120,25,17.4,Underweight,Underweight,Adult
+104,11,Male,175,10,3.3,Underweight,Underweight,Children
+105,16,Female,160,10,3.9,Underweight,Underweight,Youth
+106,21,Male,180,15,4.6,Underweight,Underweight,Youth
+107,26,Female,150,15,6.7,Underweight,Underweight,Adult
+108,31,Male,190,20,5.5,Underweight,Underweight,Adult
