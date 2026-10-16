@@ -1,142 +1,150 @@
 # Obesity Data Analysis Project
 
-This project analyzes obesity patterns across different age groups and genders using real-world health data. The goal is to explore the relationships between BMI, age, gender, and obesity categories, and to generate actionable insights through SQL, Excel, and Power BI dashboards. 
-## Business / Analytical Problem
+### Exploring BMI, Obesity Patterns, Age Groups & Gender
 
-Obesity is a major public health concern worldwide, linked to chronic diseases such as diabetes, cardiovascular conditions, and more. Understanding obesity distribution by age and gender helps healthcare professionals and policymakers design targeted interventions and preventive strategies. This project addresses the analytical problem of identifying high-risk groups and patterns in obesity prevalence.
-## Dataset Description
+## 📌 Project Overview
 
-The dataset contains health information including age, gender, height, weight, BMI, and obesity categories. Key columns include:
+This project analyzes BMI and obesity patterns across different age groups and genders using a health dataset of 108 individuals.
 
-- `ID` – Unique identifier for each individual  
-- `Age` – Age of the individual  
-- `Gender` – Male or Female  
-- `Height` – Height in meters  
-- `Weight` – Weight in kilograms  
-- `BMI` – Body Mass Index  
-- `Label` – Detailed obesity category (Underweight, Normal Weight, Overweight, Obese Class 1–3)  
-- `Simplified_Label` – Simplified obesity classification (Underweight, Normal, Overweight, Obese)  
-- `Age_Group` – Age grouping (Children, Youth, Adult, Older Adult)
-## Tools & Technologies Used
-
-- **MySQL** – For storing, querying, and analyzing the dataset with SQL  
-- **Excel** – Data cleaning, preprocessing, and preliminary analysis  
-- **Power BI** – Creating interactive dashboards and visualizations  
-- **SQL Queries** – Performing aggregation, filtering, ranking, and percentage calculations  
-- **DAX & Power Query** – For advanced calculations and data transformations in Power BI  
-- **Git & GitHub** – Version control and portfolio hosting
-## Data Cleaning & Preparation
-
-- Removed duplicates and corrected inconsistent entries in Excel  
-- Ensured BMI values were calculated correctly (`Weight / Height^2`)  
-- Added `Age_Group` column to classify individuals into Children, Youth, Adult, and Older Adult  
-- Created `Label` to group obesity categories into 6 major classes: Underweight, Normal, Overweight, Obese 1-3  
-- Imported the cleaned dataset into MySQL for further analysis
-## SQL Analysis
-
-The analysis was performed in MySQL using queries designed to answer specific business questions.
-
-
-
-In this project, I used **MySQL** to explore and analyze the obesity dataset. The goal was to uncover patterns in BMI across different age groups and genders, and to calculate the prevalence of obesity. Using SQL, I performed:
-
-- Data aggregation and grouping  
-- Percentage calculations to compare distributions  
-- Conditional logic to classify high-risk individuals  
-
-Below is a **key query** that demonstrates the analysis I performed:
-
-### Obesity Percentage by Age Group
-
-```sql
--- Calculates the proportion of obese individuals in each age group
-SELECT Age_Group,
-       ROUND(100 * SUM(CASE WHEN Simplified_Label = 'Obese' THEN 1 ELSE 0 END) / COUNT(*), 2) AS Obesity_Percentage
-FROM obesity_data
-GROUP BY Age_Group; 
-```
-
-This query shows the percentage of obese individuals in each age group, highlighting which groups are most affected. For example, it clearly identifies adults or older adults as high-risk groups, providing actionable insights for health interventions.
-
-By focusing on this query, I demonstrate the ability to combine aggregation, conditional calculations, and grouping in SQL to generate meaningful, real-world insights.
-
-### Obesity Percentage by Gender
-
-```sql
--- Calculates the percentage of individuals in each obesity category within each gender
-SELECT Gender,
-       Label,
-       COUNT(*) AS Count,
-       ROUND(100 * COUNT(*) / SUM(COUNT(*)) OVER (PARTITION BY Gender), 2) AS Percentage
-FROM obesity_data
-GROUP BY Gender, Label;
-```
-This query calculates the proportion of individuals in each obesity category for males and females separately. It highlights differences in obesity distribution between genders — for example, you might find that males have a higher percentage of overweight individuals, while females might have a higher percentage of normal weight individuals.
-
-This demonstrates the ability to use window functions, aggregation, and grouping in SQL to generate insightful, comparative analysis that can guide health interventions or further study.
-
-## Excel & Power BI Analysis
-
-In this project, I performed **end-to-end data analysis** using Excel, SQL, and Power BI, turning raw obesity data into actionable insights. Below is an overview of my work in **Excel and Power BI**.
-
-### Excel Analysis
-
-**What I did:**
-- Cleaned and prepared the dataset: removed duplicates, standardized columns, and handled missing or inconsistent entries  
-- Used **advanced formulas** (`IF`, `IFERROR`, `SUM`, `AVERAGE`, `Getpivot`, conditional logic, and so on) for calculations and error handling  
-- Built **Pivot Tables** to summarize BMI across age groups and genders  
-- Developed **6 KPIs**:
-  1. Total People 
-  2. Average BMI overall  
-  3. Total overweight individuals  
-  4. Total underweight individuals  
-  5. Total normal weight individuals  
-  6. Total obese individuals  
-- Created a **dynamic dashboard** with charts, slicers, and conditional formatting for quick data exploration  
-- Leveraged **Power Query and Power Pivot** to automate data cleaning and create calculated columns  
-- Used **DAX** for advanced calculations and metrics  
-
-
-# *Excel Dashboard:*  
-
-![Excel Dashboard](excel/obesity%20dashboard%20Excel.PNG)
-
-**Key Insights:**
-- Adults and older adults are most affected by obesity  
-- Gender differences in BMI and obesity distribution are visible  
-- Interactive dashboards allow quick exploration of trends and high-risk groups  
+The goal was to clean and transform the raw data, analyze obesity patterns using SQL, and communicate key findings through Excel and Power BI dashboards.
 
 ---
+
+## 🎯 Analytical Questions
+
+- How is the population distributed across BMI categories?
+- Which age groups have the highest average BMI?
+- What percentage of individuals are classified as obese?
+- How does obesity distribution differ between males and females?
+- How does BMI vary across age groups and weight categories?
+
+---
+
+## 🗂️ Data Preparation
+
+The original dataset contained the following fields:
+
+- ID
+- Age
+- Gender
+- Height
+- Weight
+- BMI
+- Label
+
+During the analysis, inconsistencies were identified in the original BMI values. BMI was therefore recalculated using Height and Weight:
+
+**BMI = Weight / Height²**
+
+Additional fields were then created to support the analysis:
+
+- **Simplified_Label** – grouped Obese Class 1, Obese Class 2, and Obese Class 3 into a single **Obese** category.
+- **Age_Group** – categorized individuals into **Children, Youth, Adult, and Older Adult** groups.
+
+The transformed dataset was then used for SQL analysis and dashboard development.
+
+---
+
+## 🛠️ Tools & Techniques
+
+| Tool | Purpose |
+|---|---|
+| **Excel** | Data cleaning, conditional logic, Pivot Tables, KPIs and dashboard development |
+| **SQL / MySQL** | Data aggregation, grouping and obesity analysis |
+| **Power Query** | Data transformation and preparation |
+| **Power BI** | Interactive dashboards and data visualization |
+| **DAX** | Calculated metrics and analysis |
+
+---
+
+## 💻 SQL Analysis
+
+SQL was used to analyze obesity patterns after the data preparation stage.
+
+The analysis included:
+
+- Calculating obesity percentage by age group
+- Examining obesity classifications by gender
+- Comparing category distributions across groups
+
+### Example Query
+
+```sql
+SELECT 
+    Age_Group,
+    ROUND(
+        100 * SUM(
+            CASE 
+                WHEN Simplified_Label = 'Obese' THEN 1 
+                ELSE 0 
+            END
+        ) / COUNT(*), 
+        2
+    ) AS Obesity_Percentage
+FROM obesity_data
+GROUP BY Age_Group;
+```
+
+This query calculates the percentage of individuals classified as obese within each age group.
+
+---
+
+## 📊 Executive Summary
+
+The analysis covered **108 individuals** and found:
+
+- **13 individuals (12.04%)** were classified as obese.
+- The overall average BMI was **22.12**.
+- **Underweight** was the largest BMI category at **37%**.
+- **Normal Weight** accounted for **33%**.
+- **Overweight** accounted for **18%**.
+- **Obese** accounted for approximately **12%**.
+- **Older Adults** had the highest average BMI at **26.4**, followed by **Adults at 24.0**.
 
 ### Power BI Dashboard
 
-**What I did:**
-- Connected Power BI directly to MySQL to analyze live data  
-- Built interactive **KPIs and cards** for high-level insights: total individuals, obese individuals, average BMI  
-- Designed **charts**:
-  - Bar charts: obesity by gender  
-  - Stacked column charts: obesity by age group and gender  
-  - Pie charts: BMI category proportions  
-- Implemented **cross-filtering and slicers** so selecting a category updates all visuals dynamically  
-- Used **DAX** to create custom measures and calculated columns for precise insights  
+![Power BI Obesity Dashboard](powerbi/Obesity%20Power%20Bi%20Dashboard.PNG)
 
-# *Power BI Dashboard:*  
+### Excel Dashboard
 
-![Power BI Dashboard](powerbi/Obesity%20Power%20Bi%20Dashboard.PNG)
-
-**Key Insights:**
-- Highlights relationships between age, gender, and obesity clearly  
-- Identifies high-risk groups for targeted interventions  
-- Enables interactive exploration of the dataset in real time  
+![Excel Obesity Dashboard](excel/obesity%20dashboard%20Excel.PNG)
 
 ---
 
-### Skills Highlighted
+## 🔎 Key Insights
 
-- **Excel:** Advanced formulas, Pivot Tables, conditional logic, KPIs  
-- **Power Query:** Data cleaning and transformation automation  
-- **Power Pivot & DAX:** Calculated columns and dynamic measures  
-- **Power BI:** Interactive dashboards, charts, cross-filtering, real-time analysis  
-- **SQL Integration:** Connecting Power BI to MySQL for live queries and data modeling  
+### 1. BMI Distribution Is Spread Across Multiple Categories
 
-This demonstrates my ability to **turn raw data into actionable insights**, using multiple tools, while combining **technical expertise with effective visualization and communication**.
+Underweight was the largest category at **37%**, followed by Normal Weight at **33%**, while Overweight and Obese accounted for **18%** and **12%**, respectively. This shows that the dataset contains a broad distribution of BMI classifications rather than being concentrated around obesity alone, making it important to consider the full BMI distribution when assessing the population represented in the data.
+
+### 2. Older Adults Recorded the Highest Average BMI
+
+**Older Adults** had the highest average BMI at **26.4**, followed by **Adults at 24.0**, while the younger age groups recorded lower average BMI values. This pattern makes age an important dimension for understanding how BMI varies across the dataset and highlights the Adult and Older Adult groups for further analysis.
+
+### 3. Obesity Was More Concentrated Among Older Age Groups
+
+Of the **108 individuals analyzed, 13 (12.04%)** were classified as obese. The highest obesity percentages were observed among **Adults and Older Adults**, indicating that obesity was not evenly distributed across the age groups. This suggests that age-based segmentation can provide additional context when examining obesity patterns within the dataset.
+
+### 4. Gender Reveals Additional Differences in BMI Distribution
+
+The analysis shows differences in BMI-category distribution between **males and females**. Examining gender alongside age and BMI classification provides a more detailed view of how obesity and weight categories are distributed, rather than relying solely on the overall population figures.
+
+---
+## 💡 Recommendations
+
+Based on the patterns observed in the dataset:
+
+- **For Healthcare Professionals:** Give closer analytical attention to Adults and Older Adults, who recorded higher BMI and obesity percentages in the dataset. Further assessment could help identify individuals or groups that may benefit from appropriate health and lifestyle interventions.
+
+- **For Public Health Professionals:** Use age and gender segmentation when designing health-awareness initiatives, rather than treating the population as a single group. The differences observed across these categories can help inform more targeted approaches.
+
+- **For Health Researchers:** Expand the analysis by incorporating additional variables such as physical activity, dietary habits, and relevant health indicators. This would provide more context for understanding factors associated with BMI and obesity.
+
+- **For Data Analysts & Decision-Makers:** Validate these patterns using a larger and more representative dataset before using the findings to support broader health or policy decisions, as this analysis covers only 108 individuals.
+
+> **Note:** These recommendations are based on patterns observed within this dataset and should not be interpreted as medical advice or population-level conclusions.
+---
+
+## 🚀 Skills Demonstrated
+
+**SQL | MySQL | Excel | Power BI | Power Query | DAX | Data Cleaning | Data Transformation | KPI Analysis | Data Visualization | Exploratory Data Analysis | Insight Communication**
